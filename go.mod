@@ -5,8 +5,8 @@ go 1.27.3
 require (
 	github.com/PuerkitoBio/goquery v1.13.0
 	github.com/go-telegram/bot v1.28.0
-	golang.org/x/net v0.62.0
-	golang.org/x/text v0.44.0
+	golang.org/x/net v0.65.0
+	golang.org/x/text v0.45.0
 )
 
 require github.com/andybalholm/cascadia v1.3.5 // indirect
